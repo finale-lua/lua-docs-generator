@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npx pnpm i
+      - run: npx pnpm@8 i
       - run: npm run lint
       - run: npm run test
       - run: npm run build
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npx pnpm i
+      - run: npx pnpm@8 i
       - run: npm run build
       - name: Commit & Push changes
         uses: EndBug/add-and-commit@v9.1.4
